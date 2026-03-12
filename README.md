@@ -127,6 +127,7 @@
 - [Smartbit Charts](https://www.smartbit.com.au/charts)
 - [Coingecko](https://www.coingecko.com/)
 - [Coinalyze](https://coinalyze.net)
+- [ChartScout](https://chartscout.io/) - Scan 1000+ crypto pairs for patterns like rising wedges & triangles in real-time. Get Discord/email alerts, no API keys needed. Free tier available.
 
 ## Misc
 - [Trader Dante - Free Content](https://trader-dante.com/educational-material/#free)
